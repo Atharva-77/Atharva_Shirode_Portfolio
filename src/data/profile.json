@@ -1,0 +1,101 @@
+{
+  "name": "Atharva Shirode",
+  "role": "AI & Systems Engineer",
+  "tagline": "M.S. in Computer Science, RIT. I build full-stack products, REST APIs and applied machine learning.",
+  "links": {
+    "github": "https://github.com/Atharva-77",
+    "linkedin": "https://www.linkedin.com/in/atharva-shirode/",
+    "email": "as2749@rit.edu",
+    "website": "https://atharva-shirode.netlify.app/"
+  },
+  "resume": {
+    "file": "Atharva_Shirode_Resume.pdf",
+    "downloadName": "Atharva_Shirode_Resume.pdf"
+  },
+  "experience": [
+    {
+      "company": "Intuitive Surgical",
+      "role": "Software Engineering Intern",
+      "period": "May 2025 – Aug 2025",
+      "tech": ["Express.js", "AWS S3", "React", "Amplitude", "DataDog"],
+      "bullets": [
+        "Built RESTful APIs with Express.js and implemented secure file upload to private S3 using the AWS SDK, tested with Localstack and monitored in DataDog.",
+        "Created Amplitude tracking events across My-Intuitive-WebApp, showing the business which charts users engage with.",
+        "Developed context-sensitive UI in React: standardized tooltips, accordions with checkboxes and homepage cards."
+      ]
+    },
+    {
+      "company": "London Stock Exchange Group",
+      "role": "Software Developer Intern",
+      "period": "Jan 2025 – May 2025",
+      "tech": ["Python", "TypeSpec", "Spring Boot", "REST"],
+      "bullets": [
+        "Transformed 3000+ keywords with a centralized REST API system and CSV-based configuration, using Python and TypeSpec.",
+        "Enabled non-technical product managers to generate code while improving maintainability across multiple products.",
+        "Developed a Spring Boot REST endpoint for data exchange between microservices."
+      ]
+    },
+    {
+      "company": "Techstuff Pvt. Ltd.",
+      "role": "Software Engineer",
+      "period": "Jan 2023 – Jul 2023",
+      "tech": ["Next.js", "TypeScript", "Zustand", "PlayFab"],
+      "bullets": [
+        "Developed a dynamic taxation system that cut page creation time by 10% and saved an estimated 15 hours per month.",
+        "Improved performance by 10% with Next.js server-side rendering, React Hooks and Zustand.",
+        "Created a PlayFab backend with 5+ REST APIs for weekly streaks, spin-wheel timers, player statistics and coin rewards."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Rochester Institute of Technology",
+      "degree": "M.S. in Computer Science",
+      "detail": "GPA 3.86/4",
+      "period": "Aug 2023 – May 2025"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Folks",
+      "icon": "network",
+      "summary": "A Twitter-like social platform with posts, retweets, comments, follows and search. Posts can be edited, and readers can still see the original version.",
+      "tech": ["React", "Redux", "Node.js", "Express", "MongoDB", "Firebase"],
+      "highlight": "20+ REST APIs",
+      "repo": "https://github.com/Atharva-77/Social-folks",
+      "live": "https://social-folks.vercel.app/"
+    },
+    {
+      "name": "E-Commerce Image Search",
+      "icon": "shop",
+      "summary": "A MERN store where buyers find similar products by uploading a photo (ResNet-50) and sellers get a predicted resale price (Lasso regression). Published in a Springer paper.",
+      "tech": ["React", "Express", "MongoDB", "Flask", "ResNet-50", "PayPal"],
+      "highlight": "85% price prediction accuracy",
+      "repo": "https://github.com/Atharva-77/E-Commerce-ImageSearch-PricePredict",
+      "live": "https://e-commerce-stores.vercel.app/",
+      "paper": "https://link.springer.com/chapter/10.1007/978-981-16-9605-3_57"
+    },
+    {
+      "name": "Travel Recommender",
+      "icon": "globe",
+      "summary": "Recommends destinations, hotels and attractions as a full itinerary, using collaborative and content-based filtering on scraped travel data. Built in a team of three.",
+      "tech": ["Python", "Flask", "scikit-learn", "Pandas", "BeautifulSoup"],
+      "highlight": "Hotels, places and attractions",
+      "repo": "https://github.com/Atharva-77/Travel-Recommender"
+    },
+    {
+      "name": "ML Kaggle Projects",
+      "icon": "neural",
+      "summary": "A collection of machine learning notebooks: cat and dog classification, MNIST, Fashion-MNIST, house price prediction, consumer reviews and Titanic survival.",
+      "tech": ["Python", "Jupyter"],
+      "highlight": "Six datasets, vision to tabular",
+      "repo": "https://github.com/Atharva-77/ML-Kaggle--Projects-Datasets"
+    }
+  ],
+  "skills": {
+    "Languages": ["Python", "JavaScript", "TypeScript", "Java", "C", "C++", "TypeSpec", "HTML", "CSS"],
+    "Frameworks": ["React", "Node.js", "Express.js", "Next.js", "Material-UI", "Redux", "Flask", "Firebase"],
+    "Databases": ["PostgreSQL", "MySQL", "MongoDB", "Firestore"],
+    "Tools": ["AWS", "Docker", "Linux", "Git", "CI/CD", "Jira", "Postman", "Swagger UI", "Vercel", "Netlify"]
+  }
+}
